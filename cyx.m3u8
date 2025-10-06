@@ -1,0 +1,16 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="cyx" tvg-name="Canal CYX" group-title="Free", CYX Live
+#==========================================================
+# Headers requeridos para reproducir correctamente:
+# Host: 69.162.97.131:30805
+# Connection: Keep-Alive
+# App: com.android.msandroid
+# App-Version: 43401
+# Content-Auth: /live/?user_id=810975196&trans_id=NqsD6cTChpS5_avWWQKSJbvXO&app_id=com.android.msandroid&host=69.162.97.131:30805&app_ver=43401&client_ip=181.91.86.171&expired=1759766044&auth_id=810975196_com.android.msandroid__0&dev_id=b8c1f5d665bacabe97c282dc43646708&tag=free&sign_ver=1&token=7b78eddd0f4c81172eaf608745646092&sign2_method=sign_o3&instance=0&start_moment=1759751885660&sign2=64fdaf40415a6f86e5c4b762f57ab7fe
+# Content-License: app_id=com.android.msandroid&tag=free&scheme=md5-01&media_code=cyx-7BCA096543B49d9fF5E93008926A&expired=1760346837&token=14CD24B291A9223BF4F7F92221D5C27A
+# Pragma: akamai-x-cache-on
+# Ranger-Id: 77TaCm0RKjDdFIzHY59lx72UllfG3id_zp
+# User-Agent: Ranger/4.7.9-20904f43
+# X-Buffer: 23480832552
+#==========================================================
+http://69.162.97.131:30805/live/cyx-7BCA096543B49d9fF5E93008926A.m3u8
